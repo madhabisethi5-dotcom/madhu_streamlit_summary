@@ -1,7 +1,7 @@
 import streamlit as st
 from google import genai
  
-client = genai.Client(api_key="AIzaSyByxAvghwrrjTBczinskJvm1BOrAM7iNi8")
+client = genai.Client(api_key="ADD_YOUR_OWN_APIKEY")
 st.title("MadhuGPT")
 def answers(question):
     response = client.models.generate_content(
@@ -22,3 +22,4 @@ if st.button('Generat answer'):
             st.balloons()
     else:
         st.warning('Pleas Uploade the file first')
+
